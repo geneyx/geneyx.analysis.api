@@ -7,7 +7,7 @@ This project now uses the [AdvancedAnalysisFileParser](https://pypi.org/project/
 ## Installation
 
 ```bash
-pip install AdvancedAnalysisFileParser==0.1.4
+pip install AdvancedAnalysisFileParser==0.1.5
 ```
 
 ## Quickstart
